@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: sans-serif;
+}
+
+
+#main {
+  display: grid;
+  place-items: center;
+}
+
+
+h2 {
+  font-size: 6rem;
+  color: rgb(139, 70, 203); 
+  margin: 8px;
+  padding: 12px;
+  font-style: oblique;
+}
+
+button {
+  margin: 8px;
+  padding: 12px;
+  font-style: oblique;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  background-color: rgb(209, 176, 239);
+}
